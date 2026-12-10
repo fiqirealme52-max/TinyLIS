@@ -1,6 +1,6 @@
 # Tiny LIS: Shortest Python Subsequence Solver Wins
 
-`main.py` — **245 bytes**.
+`main.py` — **229 bytes**.
 
 Reads the single test file from `/input/*.in`, writes LIS lengths to `/output/<id>.out`.
 
